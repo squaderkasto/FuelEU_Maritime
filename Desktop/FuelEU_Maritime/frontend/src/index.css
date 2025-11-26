@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+html {
+  @apply bg-slate-50 text-slate-900;
+}
+
+body {
+  @apply font-sans;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-slate-200 text-slate-900 rounded-lg hover:bg-slate-300 transition;
+}
+
+.table-container {
+  @apply overflow-x-auto rounded-lg border border-slate-200;
+}
+
+table {
+  @apply w-full border-collapse;
+}
+
+thead {
+  @apply bg-slate-100 border-b border-slate-200;
+}
+
+th {
+  @apply px-4 py-3 text-left font-semibold text-slate-700;
+}
+
+td {
+  @apply px-4 py-2 border-b border-slate-200;
+}
+
+tbody tr:hover {
+  @apply bg-slate-50;
+}
+
+.card {
+  @apply bg-white rounded-lg p-6 shadow-sm border border-slate-200;
+}
+
+.badge {
+  @apply inline-block px-3 py-1 rounded-full text-sm font-medium;
+}
+
+.badge-success {
+  @apply bg-green-100 text-green-800;
+}
+
+.badge-danger {
+  @apply bg-red-100 text-red-800;
+}
+
+.badge-warning {
+  @apply bg-yellow-100 text-yellow-800;
+}
